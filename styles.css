@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #FFD6E8;
+}
+
+/* HERO SECTION */
+
+.hero{
+    width: 100%;
+    height: 100vh;
+
+    background-image: url('imagesfrontpage.jpg.png');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* OVERLAY BOX */
+
+.overlay{
+    background: rgba(255, 182, 193, 0.3);
+
+    backdrop-filter: blur(5px);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    color: white;
+}
+
+/* TITLE */
+
+h1{
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+
+p{
+    font-size: 22px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* BUTTON */
+
+button{
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #E75480;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+
+button:hover{
+    background-color: #d63c6c;
+
+    transform: scale(1.05);
+}
