@@ -1,85 +1,194 @@
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
 }
 
 body{
-    background-color: #FFD6E8;
+    background:#FFD6E8;
 }
 
-/* HERO SECTION */
+/* HERO */
 
-.hero{
-    width: 100%;
-    height: 100vh;
-
-    background-image: url('imagesfrontpage.jpg.png');
-
-    background-size: cover;
-    background-position: center;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-/* OVERLAY BOX */
-
-.overlay{
-    background: rgba(255, 182, 193, 0.3);
-
-    backdrop-filter: blur(5px);
-
-    padding: 40px;
-
-    border-radius: 20px;
-
+.hero {
     text-align: center;
-
-    color: white;
+    padding-top: 80px;
+    background: #f8d7e6;
+    height: 100vh;
 }
 
-/* TITLE */
+.hero-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    display: block;
+    margin: 0 auto 20px;
 
-h1{
-    font-size: 70px;
-    margin-bottom: 15px;
 }
 
-/* TEXT */
+.hero-btn{
+    text-decoration:none;
+
+    background:#E75480;
+
+    color:white;
+
+    padding:15px 30px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#D63C6C;
+
+    transform:scale(1.05);
+}
+
+/* ABOUT */
+
+.about{
+    padding:80px 10%;
+}
+
+.about h2{
+    text-align:center;
+    color:#E75480;
+    margin-bottom:40px;
+}
+
+.about-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.box{
+    flex:1;
+    min-width:300px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.box h3{
+    color:#E75480;
+    margin-bottom:15px;
+}
+
+/* HOBBIES */
+
+.hobbies{
+    padding:80px 10%;
+}
+
+.hobbies h2{
+    text-align:center;
+    color:#E75480;
+    margin-bottom:40px;
+}
+
+.hobby-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.hobby-link{
+    text-decoration:none;
+    color:black;
+}
+
+.hobby-card{
+    width:300px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+}
+
+.hobby-card:hover{
+    transform:translateY(-10px);
+}
+
+.hobby-card h3{
+    color:#E75480;
+    margin-bottom:15px;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:80px 10%;
+}
+
+.contact h2{
+    text-align:center;
+    color:#E75480;
+    margin-bottom:30px;
+}
+
+.contact-box{
+    background:white;
+
+    max-width:600px;
+
+    margin:auto;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.contact-box p{
+    margin:15px 0;
+}
+
+.contact-box a{
+    color:#E75480;
+    text-decoration:none;
+}
+
+.contact-box a:hover{
+    text-decoration:underline;
+}
+
+/* GENERAL */
 
 p{
-    font-size: 22px;
-    margin-bottom: 25px;
-    line-height: 1.5;
+    line-height:1.8;
 }
 
-/* BUTTON */
-
-button{
-    padding: 12px 25px;
-
-    border: none;
-
-    border-radius: 10px;
-
-    background-color: #E75480;
-
-    color: white;
-
-    font-size: 16px;
-
-    cursor: pointer;
-
-    transition: 0.3s;
+h2{
+    font-size:36px;
 }
 
-/* BUTTON HOVER */
-
-button:hover{
-    background-color: #d63c6c;
-
-    transform: scale(1.05);
+section{
+    scroll-margin-top:30px;
 }
